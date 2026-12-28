@@ -24,7 +24,7 @@
 
 ## O que faz
 
-A etiqueta ETA (VIS) das motocicletas traz o NIV impresso e em código de barras Code 128. Quando ela está riscada, rasgada ou apagada, os leitores comuns não leem nada. O Decode ETA lê o código **símbolo a símbolo**, mede cada barra e usa o **dígito verificador** do Code 128 e as **regras de formação do NIV** para reconstituir o que falta. Ao final, informa o nível de confiança da leitura.
+A etiqueta ETA (VIS) das motocicletas traz o NIV impresso e em código de barras Code 128. Quando ela está riscada, rasgada ou apagada, os leitores comuns não leem nada. O Decode ETA lê o código **símbolo a símbolo**, mede cada barra e usa o **símbolo verificador** do Code 128 e as **regras de formação do NIV** para reconstituir o que falta. Ao final, informa o nível de confiança da leitura.
 
 <p align="center">
   <img src="docs/antes-depois.jpg" alt="Etiqueta danificada e a leitura reconstituída pelo Decode ETA" width="760">
