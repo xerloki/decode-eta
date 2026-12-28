@@ -47,6 +47,22 @@ O resultado traz o NIV, o nível de confiança, as outras sequências que també
 | Como trabalha | Acha o código sozinho, inclusive em fotos inteiras | Lê a etiqueta endireitada símbolo a símbolo e separa as áreas destruídas |
 | Confiança | Confiável, provável ou incerto | Alta, média ou baixa |
 
+## Por dentro da leitura
+
+As figuras abaixo saem do próprio programa, já em 4:3 para o laudo. É a mesma etiqueta da imagem acima, com os 3 últimos caracteres tarjados.
+
+**Leitura símbolo a símbolo (Método 2).** A faixa das barras, o perfil de intensidade medido, as barras reconstituídas na mesma grade e a tabela com as larguras e a correlação de cada símbolo.
+
+<p align="center"><img src="docs/leitura-simbolo-a-simbolo.jpg" alt="Painel da leitura símbolo a símbolo" width="900"></p>
+
+**Etapas de realce.** A etiqueta endireitada passa por realces diferentes. As áreas destruídas (em vermelho no último quadro) entram como "sem informação", em vez de serem lidas como barras.
+
+<p align="center"><img src="docs/etapas-de-realce.jpg" alt="Painel com as etapas de realce da etiqueta" width="900"></p>
+
+**Método 1.** A separação dos símbolos sobre a etiqueta, com a nota de cada um.
+
+<p align="center"><img src="docs/metodo1-anotado.jpg" alt="Leitura anotada do Método 1" width="900"></p>
+
 ## Funciona sem internet
 
 Todo o processamento acontece no próprio aparelho, com o núcleo compilado em WebAssembly. **A foto não é enviada a lugar nenhum.** Depois do primeiro acesso, o site abre sem conexão e pode ser instalado como aplicativo pelo menu do navegador ("Instalar" ou "Adicionar à tela inicial").
