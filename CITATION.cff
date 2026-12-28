@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Ao usar o Decode ETA, cite o artigo indicado em preferred-citation."
+title: "Decode ETA"
+version: "1.3"
+date-released: "2026-12-27"
+url: "https://xerloki.github.io/decode-eta/"
+repository-code: "https://github.com/xerloki/decode-eta"
+authors:
+  - family-names: "Santos"
+    given-names: "José de Nazareno Ferreira"
+    email: "nazarenoferreira09@gmail.com"
+preferred-citation:
+  type: article
+  title: "Reconstituição símbolo a símbolo do código de barras Code 128 em etiquetas de identificação veicular danificadas: o Decode ETA e sua validação em série consecutiva de casos"
+  authors:
+    - family-names: "Santos"
+      given-names: "José de Nazareno Ferreira"
+  year: 2026
+  date-published: "2026-12-27"
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25702930"
+  url: "https://doi.org/10.5281/zenodo.25702930"
+  languages:
+    - por
+  license: CC-BY-4.0
+  notes: "Preprint, versão 1.0"

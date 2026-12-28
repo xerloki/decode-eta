@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25702930"><img alt="DOI 10.5281/zenodo.25702930" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25702930.svg"></a>
   <img alt="Versão 1.3" src="https://img.shields.io/badge/vers%C3%A3o-1.3-f4b400?style=flat-square">
   <img alt="Funciona sem internet" src="https://img.shields.io/badge/funciona-sem%20internet-2fb36a?style=flat-square">
   <img alt="A foto não sai do aparelho" src="https://img.shields.io/badge/foto-n%C3%A3o%20sai%20do%20aparelho-8d949c?style=flat-square">
@@ -70,7 +71,18 @@ Todo o processamento acontece no próprio aparelho, com o núcleo compilado em W
 ## Validação
 
 - A versão web (1.3) foi conferida contra o programa de mesa (1.2) com as mesmas imagens. O Método 2 deu resultado idêntico nos 12 casos da série. O Método 1 deu resultado idêntico em 20 das 23 entradas; as 3 diferenças são fotos inteiras em que nenhuma das versões encontra o código.
-- Há uma série de casos reais em andamento, com cada leitura conferida nos sistemas oficiais. Os resultados serão publicados ao final da série.
+- Numa série consecutiva de 12 fotografias de etiquetas reais, com cada leitura conferida na base nacional de veículos, o leitor convencional não leu nenhuma. O Método 2 recuperou o NIV completo em 11 (91,7%) e o Método 1, em 10 (83,3%). A única etiqueta não lida tinha parte das barras arrancada. Nenhum NIV completo incorreto foi produzido, e todas as leituras de confiança alta ou média estavam corretas. Dos 11 veículos identificados, 8 tinham registro de roubo ou furto. Os detalhes estão no artigo abaixo.
+
+## Artigo
+
+O método e a validação estão descritos no artigo, publicado como preprint no Zenodo:
+
+> SANTOS, José de Nazareno Ferreira dos. **Reconstituição símbolo a símbolo do código de barras Code 128 em etiquetas de identificação veicular danificadas**: o Decode ETA e sua validação em série consecutiva de casos. Versão 1.0. Zenodo, 2026. Preprint. DOI: [10.5281/zenodo.25702930](https://doi.org/10.5281/zenodo.25702930).
+
+- Registro no Zenodo: https://doi.org/10.5281/zenodo.25702930
+- PDF neste repositório: [docs/decode-eta-artigo.pdf](docs/decode-eta-artigo.pdf)
+
+Ao usar o Decode ETA em laudo, parecer ou trabalho acadêmico, cite o artigo pela referência acima. O botão **Cite this repository**, na lateral do GitHub, gera a mesma citação em outros formatos.
 
 ## Limites
 
