@@ -75,14 +75,39 @@ Todo o processamento acontece no próprio aparelho, com o núcleo compilado em W
 
 ## Artigo
 
-O método e a validação estão descritos no artigo, publicado como preprint no Zenodo:
-
-> SANTOS, José de Nazareno Ferreira dos. **Reconstituição símbolo a símbolo do código de barras Code 128 em etiquetas de identificação veicular danificadas**: o Decode ETA e sua validação em série consecutiva de casos. Versão 1.0. Zenodo, 2026. Preprint. DOI: [10.5281/zenodo.25702930](https://doi.org/10.5281/zenodo.25702930).
+O método e a validação estão descritos no artigo publicado como preprint no Zenodo.
 
 - Registro no Zenodo: https://doi.org/10.5281/zenodo.25702930
 - PDF neste repositório: [docs/decode-eta-artigo.pdf](docs/decode-eta-artigo.pdf)
 
-Ao usar o Decode ETA em laudo, parecer ou trabalho acadêmico, cite o artigo pela referência acima. O botão **Cite this repository**, na lateral do GitHub, gera a mesma citação em outros formatos.
+## Como citar
+
+Ao usar o Decode ETA em laudo, parecer ou trabalho acadêmico, cite o artigo:
+
+**ABNT**
+
+> SANTOS, José de Nazareno Ferreira dos. **Reconstituição símbolo a símbolo do código de barras Code 128 em etiquetas de identificação veicular danificadas**: o Decode ETA e sua validação em série consecutiva de casos. Versão 1.0. Zenodo, 2026. Preprint. DOI: 10.5281/zenodo.25702930. Disponível em: https://doi.org/10.5281/zenodo.25702930.
+
+**APA**
+
+> Santos, J. de N. F. (2026). *Reconstituição símbolo a símbolo do código de barras Code 128 em etiquetas de identificação veicular danificadas: o Decode ETA e sua validação em série consecutiva de casos* (Versão 1.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25702930
+
+**BibTeX**
+
+```bibtex
+@misc{santos2026decodeeta,
+  author    = {Santos, Jos{\'e} de Nazareno Ferreira dos},
+  title     = {Reconstitui{\c{c}}{\~a}o s{\'i}mbolo a s{\'i}mbolo do c{\'o}digo de barras {Code 128} em etiquetas de identifica{\c{c}}{\~a}o veicular danificadas: o {Decode ETA} e sua valida{\c{c}}{\~a}o em s{\'e}rie consecutiva de casos},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.25702930},
+  url       = {https://doi.org/10.5281/zenodo.25702930}
+}
+```
+
+O botão **Cite this repository**, na lateral do GitHub, também gera a citação.
 
 ## Limites
 
