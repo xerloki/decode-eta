@@ -1,32 +1,73 @@
-# Decode ETA
+<p align="center">
+  <img src="icones/icone-192.png" width="96" alt="Ícone do Decode ETA">
+</p>
 
-Leitura e reconstituição do NIV em etiquetas ETA (VIS) danificadas de motocicletas, a partir de uma foto. O programa lê o código de barras Code 128 símbolo a símbolo e usa o dígito verificador e as regras do NIV para reconstituir o que está apagado.
+<h1 align="center">Decode ETA</h1>
 
-**Use direto no navegador:** https://xerloki.github.io/decode-eta/
+<p align="center">
+  Leitura e reconstituição do NIV em etiquetas ETA danificadas de motocicletas, direto no navegador.
+</p>
+
+<p align="center">
+  <a href="https://xerloki.github.io/decode-eta/"><b>Abrir o Decode ETA</b></a>
+</p>
+
+<p align="center">
+  <img alt="Versão 1.3" src="https://img.shields.io/badge/vers%C3%A3o-1.3-f4b400?style=flat-square">
+  <img alt="Funciona sem internet" src="https://img.shields.io/badge/funciona-sem%20internet-2fb36a?style=flat-square">
+  <img alt="A foto não sai do aparelho" src="https://img.shields.io/badge/foto-n%C3%A3o%20sai%20do%20aparelho-8d949c?style=flat-square">
+</p>
+
+<p align="center">
+  <img src="docs/telas.jpg" alt="O Decode ETA no computador e no celular" width="900">
+</p>
+
+## O que faz
+
+A etiqueta ETA (VIS) das motocicletas traz o NIV impresso e em código de barras Code 128. Quando ela está riscada, rasgada ou apagada, os leitores comuns não leem nada. O Decode ETA lê o código **símbolo a símbolo**, mede cada barra e usa o **dígito verificador** do Code 128 e as **regras de formação do NIV** para reconstituir o que falta. Ao final, informa o nível de confiança da leitura.
+
+<p align="center">
+  <img src="docs/antes-depois.jpg" alt="Etiqueta danificada e a leitura reconstituída pelo Decode ETA" width="760">
+</p>
 
 ## Como usar
 
-1. Escolha o método. O **Método 1 (Leitor ETA)** acha o código sozinho e serve para etiquetas legíveis ou pouco gastas. O **Método 2 (ReconstituiNIV)** é para etiquetas muito danificadas: você marca os 4 cantos e ele reconstitui símbolo a símbolo.
-2. Tire ou escolha a foto da etiqueta.
-3. Se souber parte do NIV, informe no padrão (use `?` no que falta). Toque em **Ler NIV**.
-4. O resultado traz o NIV, o nível de confiança, as alternativas que também fecham o verificador, o relatório (.txt) e figuras 4:3 para o laudo.
+1. Abra **https://xerloki.github.io/decode-eta/** no celular ou no computador.
+2. Escolha o método e tire ou escolha a foto da etiqueta.
+3. Marque os 4 cantos da etiqueta e toque em **Endireitar etiqueta**. No Método 1 este passo é opcional.
+4. Se souber parte do NIV, informe no padrão (use `?` no que falta) e toque em **Ler NIV**.
+
+O resultado traz o NIV, o nível de confiança, as outras sequências que também fecham o verificador, um relatório em texto e figuras em 4:3 para uso em laudo.
+
+### Os dois métodos
+
+| | Método 1, Leitor ETA | Método 2, ReconstituiNIV |
+|---|---|---|
+| Para quê | Etiquetas legíveis ou pouco gastas | Etiquetas muito danificadas |
+| Como trabalha | Acha o código sozinho, inclusive em fotos inteiras | Lê a etiqueta endireitada símbolo a símbolo e separa as áreas destruídas |
+| Confiança | Confiável, provável ou incerto | Alta, média ou baixa |
 
 ## Funciona sem internet
 
-A foto é processada no próprio aparelho e não é enviada a lugar nenhum. Depois do primeiro acesso, o site funciona offline e pode ser instalado como aplicativo (menu do navegador, "Instalar" ou "Adicionar à tela inicial").
+Todo o processamento acontece no próprio aparelho, com o núcleo compilado em WebAssembly. **A foto não é enviada a lugar nenhum.** Depois do primeiro acesso, o site abre sem conexão e pode ser instalado como aplicativo pelo menu do navegador ("Instalar" ou "Adicionar à tela inicial").
 
-## Privacidade
+## Validação
 
-Veja [PRIVACIDADE.md](PRIVACIDADE.md). Resumo: o site conta, de forma anônima, visitas, leituras (método e nível de confiança) e as respostas à pergunta "Conferiu na consulta?". Nunca envia foto, NIV, placa ou identificador do aparelho. A UF e a cidade/unidade só são registradas se a pessoa informar.
+- A versão web (1.3) foi conferida contra o programa de mesa (1.2) com as mesmas imagens. O Método 2 deu resultado idêntico nos 12 casos da série. O Método 1 deu resultado idêntico em 20 das 23 entradas; as 3 diferenças são fotos inteiras em que nenhuma das versões encontra o código.
+- Há uma série de casos reais em andamento, com cada leitura conferida nos sistemas oficiais. Os resultados serão publicados ao final da série.
 
 ## Limites
 
-O resultado é auxiliar. Confirme o NIV na gravação do chassi e nos sistemas oficiais antes de afirmar qualquer coisa em laudo. Leituras com confiança baixa ou incerta não devem ser usadas sem essa conferência.
+O resultado é **auxiliar**. Confirme o NIV na gravação do chassi e nos sistemas oficiais antes de afirmar qualquer coisa em laudo. Leituras com confiança baixa ou incerta não devem ser usadas sem essa conferência. O programa foi desenvolvido e testado com etiquetas de motocicletas Honda.
 
-## Licença
+## Privacidade
 
-© 2026 Nazareno Santos. Todos os direitos reservados (veja [LICENCA.txt](LICENCA.txt)). O código-fonte não é público. Componentes de terceiros estão listados na pasta `licencas/`.
+Veja [PRIVACIDADE.md](PRIVACIDADE.md). O site conta, de forma anônima, o uso e as respostas à pergunta "Conferiu na consulta?". Nunca envia foto, NIV, placa ou identificador do aparelho.
 
-## Sugestões
+## Autoria e licença
 
-Use o formulário na página **Sobre** do site. Não escreva NIV, placa ou dados de pessoas.
+Desenvolvido pelo **Perito Criminal Nazareno Santos** (Ceará).
+
+© 2026 Nazareno Santos. Todos os direitos reservados. Veja [LICENCA.txt](LICENCA.txt). O código-fonte não é público. Componentes de terceiros e suas licenças estão na pasta [`licencas/`](licencas/).
+
+Sugestões e relatos de uso: formulário na página **Sobre** do site. Não envie NIV, placa ou dados de pessoas.
