@@ -123,4 +123,6 @@ Desenvolvido pelo **Perito Criminal Nazareno Santos** (Ceará).
 
 © 2026 Nazareno Santos. Todos os direitos reservados. Veja [LICENCA.txt](LICENCA.txt). O código-fonte não é público. Componentes de terceiros e suas licenças estão na pasta [`licencas/`](licencas/).
 
+Contato: [nazarenoferreira09@gmail.com](mailto:nazarenoferreira09@gmail.com) · Instagram [@nazareno.rar](https://www.instagram.com/nazareno.rar/)
+
 Sugestões e relatos de uso: formulário na página **Sobre** do site. Não envie NIV, placa ou dados de pessoas.
