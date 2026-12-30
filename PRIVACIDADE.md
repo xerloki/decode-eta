@@ -12,9 +12,12 @@ Para medir o uso e a taxa de acerto, o site envia eventos anônimos para uma pla
 | Visita | nada além do tipo do evento |
 | Leitura feita | método (1 ou 2) e nível de confiança |
 | "Conferiu na consulta?" | método, nível de confiança e a resposta (sim, não ou ainda não consultei) |
-| Sugestão | o texto que a pessoa escreveu |
 
 Em todos os eventos vão também a versão do programa e, **só se a pessoa informar**, a UF e a cidade ou unidade. Dá para mudar ou apagar esse local a qualquer momento na página "Uso no Brasil".
+
+## Sugestões
+
+O botão de sugestão abre o aplicativo de e-mail da própria pessoa, com a mensagem endereçada ao autor. O site não recebe nem guarda esse texto.
 
 ## O que nunca é enviado
 

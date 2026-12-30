@@ -125,4 +125,4 @@ Desenvolvido pelo **Perito Criminal Nazareno Santos** (Ceará).
 
 Contato: [nazarenoferreira09@gmail.com](mailto:nazarenoferreira09@gmail.com) · Instagram [@nazareno.rar](https://www.instagram.com/nazareno.rar/)
 
-Sugestões e relatos de uso: formulário na página **Sobre** do site. Não envie NIV, placa ou dados de pessoas.
+Sugestões e relatos de uso: botão de e-mail na página **Sobre** do site, ou direto para nazarenoferreira09@gmail.com. Não envie NIV, placa ou dados de pessoas.
